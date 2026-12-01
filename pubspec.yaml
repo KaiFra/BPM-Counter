@@ -14,7 +14,7 @@ dependencies:
   flutter:
     sdk: flutter
   # Raw PCM stream from the microphone. Adds only RECORD_AUDIO to the manifest.
-  record: ^7.1.2
+  record: ^7.2.0
   # Remembers the filter settings between launches (local storage only).
   shared_preferences: ^2.5.6
 
